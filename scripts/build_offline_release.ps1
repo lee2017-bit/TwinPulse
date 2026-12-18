@@ -62,7 +62,7 @@ foreach ($relative in @(
     "packages\twinpulse_robot_safety\raw_ros_record.py",
     "config\python-runtime-requirements.lock",
     "extensions\twinpulse.extension\config\extension.toml",
-    "docs\COMPANY_PC_INSTALL.md", "docs\QUICKSTART.md"
+    "docs\QUICKSTART.md"
 )) { Copy-ReleaseFile $relative }
 foreach ($relativeRoot in @(
     "packages\twinpulse_core\src", "packages\twinpulse_provider\src",

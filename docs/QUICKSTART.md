@@ -60,4 +60,4 @@ Run `Prepare-Robot.cmd` once, start `Start-TwinPulse.cmd` (development channel),
 - **Route refused or safety stop:** Keep the reported error code and trace ID. Do not bypass validation or the robot-side guards; re-arm and run a bootstrap stop before the next physical route.
 - **Company offline install blocked:** Verify every transfer part, the Python/Isaac prerequisites, and company execution policy. Do not disable security controls to make the installer run.
 
-For detailed Korean company-install notes see [Company PC install](COMPANY_PC_INSTALL.md). For verified and unverified milestones see [Progress](progress.md). Local checks and actual Isaac acceptance are different; only report an actual Isaac pass with the corresponding run/capture evidence.
+For verified and unverified milestones see [Progress](progress.md). Local checks and actual Isaac acceptance are different; only report an actual Isaac pass with the corresponding run/capture evidence.

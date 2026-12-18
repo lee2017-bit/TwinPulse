@@ -31,7 +31,7 @@ FORBIDDEN_PARTS = {"outputs", "captures", "saved-projects", "projects", "dataset
 OWNED_ROOTS = ("packages/", "scripts/", "tests/", "extensions/twinpulse.extension/")
 OWNED_TYPES = {".py", ".ps1", ".sh", ".cpp", ".hpp", ".txt", ".md", ".toml", ".patch", ".json"}
 ROOT_DOCUMENTS = {"LICENSE", "NOTICE", "CITATION.cff", "THIRD_PARTY_NOTICES.md",
-                  "docs/LICENSING.md", "docs/COMPANY_PC_INSTALL.md", "docs/QUICKSTART.md",
+                  "docs/LICENSING.md", "docs/QUICKSTART.md",
                   "docs/RELEASE_PROVENANCE.md", "Install-Offline.cmd", "Start-TwinPulse.cmd",
                   "config/python-runtime-requirements.lock", "provenance-audit.json"}
 
